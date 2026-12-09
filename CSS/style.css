@@ -1,0 +1,24 @@
+:root {
+  --red: #7B262F;
+  --sage: #97AB9E;
+  --olive: #6B7761;
+  --rust: #8C523C;
+  --brown: #493E35;
+  --night: #2C2A31;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background: var(--night);
+  color: var(--sage);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.6;
+}
