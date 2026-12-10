@@ -1,0 +1,29 @@
+!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hyr | Aura Parfum</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <div data-include="header.html"></div>
+  <main>
+    <section class="section">
+      <form class="form card" id="login-form" novalidate>
+        <h1>Hyr në llogari</h1>
+        <label>Email <input type="email" name="email" required></label>
+        <label>Fjalëkalimi
+          <span class="pw"><input type="password" name="password" required minlength="6"><button type="button" class="toggle-pw">Shfaq</button></span>
+        </label>
+        <label class="check"><input type="checkbox" name="remember"> Më mbaj mend</label>
+        <p class="error" role="alert"></p>
+        <button class="btn" type="submit">Hyr</button>
+        <p>Nuk ke llogari? <a href="signup.html">Regjistrohu</a></p>
+      </form>
+    </section>
+  </main>
+  <div data-include="footer.html"></div>
+</body>
+</html>
