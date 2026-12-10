@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Regjistrimi | Aura Parfum</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <div data-include="header.html"></div>
+  <main>
+    <section class="section">
+      <form class="form card" id="register-form" novalidate>
+        <h1>Krijo llogari</h1>
+        <label>Emri dhe mbiemri <input type="text" name="name" required minlength="3"></label>
+        <label>Email <input type="email" name="email" required></label>
+        <label>Qyteti
+          <select name="city" required>
+            <option value="">Zgjidh qytetin</option>
+            <option>Prishtinë</option><option>Prizren</option><option>Pejë</option><option>Gjakovë</option>
+          </select>
+        </label>
+        <fieldset>
+          <legend>Aroma e preferuar</legend>
+          <label class="check"><input type="radio" name="scent" value="lulore" checked> Lulore</label>
+          <label class="check"><input type="radio" name="scent" value="drunore"> Drunore</label>
+          <label class="check"><input type="radio" name="scent" value="agrume"> Agrume</label>
+        </fieldset>
+        <label>Fjalëkalimi
+          <span class="pw"><input type="password" name="password" required minlength="6"><button type="button" class="toggle-pw">Shfaq</button></span>
+        </label>
+        <label class="check"><input type="checkbox" name="terms" required> Pranoj kushtet e përdorimit</label>
+        <p class="error" role="alert"></p>
+        <button class="btn" type="submit">Regjistrohu</button>
+        <p>Ke llogari? <a href="login.html">Hyr</a></p>
+      </form>
+    </section>
+  </main>
+  <div data-include="footer.html"></div>
+</body>
+</html>
