@@ -339,3 +339,26 @@ nav a.active {
     display: none;
     width: 100%;
   }
+
+  nav.open {
+    display: block;
+  }
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 16px;
+  }
+  .slide {
+    padding: 32px 56px;
+    min-height: 320px;
+  }
+  .slide h2 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 600px) {
+  .products .card {
+    flex-basis: 100%;
+  }
+}
