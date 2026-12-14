@@ -53,3 +53,98 @@ function initSlider() {
       dotsBox.appendChild(dot);
     })(i);
   }
+function goTo(i) {
+    index = (i + total) % total;
+    track.style.transform = "translateX(-" + (index * 100) + "%)";
+
+    var dots = dotsBox.querySelectorAll(".dot");
+    for (var j = 0; j < dots.length; j++) {
+      if (j === index) {
+        dots[j].classList.add("active");
+      } else {
+        dots[j].classList.remove("active");
+      }
+    }
+  }
+
+  function restart() {
+    clearInterval(timer);
+    timer = setInterval(function () {
+      goTo(index + 1);
+    }, 5000);
+  }
+
+  if (prevBtn) {
+    prevBtn.addEventListener("click", function () {
+      goTo(index - 1);
+      restart();
+    });
+  }
+
+  if (nextBtn) {
+    nextBtn.addEventListener("click", function () {
+      goTo(index + 1);
+      restart();
+    });
+  }
+
+  goTo(0);
+  restart();
+}
+
+function initPasswordToggle() {
+  var buttons = document.querySelectorAll(".toggle-pw");
+
+  for (var i = 0; i < buttons.length; i++) {
+    buttons[i].addEventListener("click", function () {
+      var input = this.previousElementSibling;
+      if (!input) return;
+
+      if (input.type === "password") {
+        input.type = "text";
+        this.textContent = "Fshih";
+      } else {
+        input.type = "password";
+        this.textContent = "Shfaq";
+      }
+    });
+  }
+}
+  function goTo(i) {
+    index = (i + total) % total;
+    track.style.transform = "translateX(-" + (index * 100) + "%)";
+
+    var dots = dotsBox.querySelectorAll(".dot");
+    for (var j = 0; j < dots.length; j++) {
+      if (j === index) {
+        dots[j].classList.add("active");
+      } else {
+        dots[j].classList.remove("active");
+      }
+    }
+  }
+
+  function restart() {
+    clearInterval(timer);
+    timer = setInterval(function () {
+      goTo(index + 1);
+    }, 5000);
+  }
+
+  if (prevBtn) {
+    prevBtn.addEventListener("click", function () {
+      goTo(index - 1);
+      restart();
+    });
+  }
+
+  if (nextBtn) {
+    nextBtn.addEventListener("click", function () {
+      goTo(index + 1);
+      restart();
+    });
+  }
+
+  goTo(0);
+  restart();
+}
